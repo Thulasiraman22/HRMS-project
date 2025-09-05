@@ -1,0 +1,26 @@
+# Server configuration
+server.port=8088
+
+  # Spring application name
+spring.application.name=scheduler-service
+
+  # Mail configuration
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=thulasiraman22092002@gmail.com
+spring.mail.password=ghbn aoyr qipm nimi
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+  # Eureka client configuration
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka
+eureka.instance.prefer-ip-address=true
+
+  # Configurable CRON expressions
+cron.payroll=*/30 * * * * ?
+cron.attendance.daily=*/30 * * * * ?
+cron.attendance.weekly=*/30 * * * * ?
+cron.reminders.leaves=*/30 * * * * ?
+
+  # Logging levels
+logging.level.org.springframework.cloud.openfeign=DEBUG
